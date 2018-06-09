@@ -43,7 +43,7 @@ Food lovers are always in search good food. Apart from trying famous restaurant 
   
 ## Target Audience
 * Food enthusiast who wants to try different food.
-* Chef or food vendors who want to serve to masses.
+* Chef or food vendors who want to serve to the masses.
 * Famous restaurant who want to post about themselves.
 
 ## Solution Proposal
