@@ -1,7 +1,7 @@
 # 1. Accommodare
 
 ## Problem Statement
-Students who are planning to join colleges across the country and looking for accommodation right now either need to get in contact with leasing/housing community or they need to scroll through ads posted on social websites group like Facebook which can't be filtered according to their requirement. It makes process of finding accommodation quite cumbersome specially for international students for whom complete country is totally new. All students are in search of a platform which is free, helps in saving money via avoiding initial brokerage fee and saves time via providing them filters according to their requirements.  
+Students who are planning to join colleges across the country and looking for accommodation nowadays either need to get in contact with leasing/housing community or they need to scroll through ads posted on social websites group like Facebook which can't be filtered according to their requirement. It makes process of finding accommodation quite cumbersome specially for international students for whom complete country is totally new. All students are in search of a platform which is free, helps in saving money via avoiding initial brokerage fee and saves time via providing them filters according to their requirements.  
 
 ## Target Audience
 * Students who are looking permanent accommodation.
@@ -10,7 +10,7 @@ Students who are planning to join colleges across the country and looking for ac
 * Traveler looking for temporary accommodation.
 
 ## Solution Proposal
-Accommodare will be a platform which will try to solve all these issue and will be dedicated for students and travelers. Where user can post housing for annual lease or post space available for how many people along with type of accommodation temporary or permanent and duration. It will provide filters to ease user search on basis of multiple factors including accommodation cost, size, type and user preferences like gender and nationality.
+Accommodare will be a platform which will try to solve all these issue and will be dedicated for students and travelers. Where user can post housing for annual lease or post space available for how many people along with type of accommodation temporary or permanent and duration. It will provide filters to ease user search on basis of multiple factors including accommodation cost, size, type and user preferences like gender and nationality. Student will be able to search for accommodation on the basis of college he's joining and add filter according to his requirement.
 
 ## Data Sources
 Want to discuss with faculty regarding api usage. As product can be standalone project without api usage.\
@@ -35,4 +35,23 @@ MovieBuzz will be a platform offering diverse collection of movies from differen
 ## Data Sources
 [IMDB](http://www.omdbapi.com/)\
 [TMDB](https://www.themoviedb.org/?language=en)
+
+# 3. FoodFeed
+
+## Problem Statement
+Food lovers are always in search good food. Apart from trying famous restaurant they are also keep looking for something special from new places on the other hand local vendors or chefs of particular areas are also looking for platform to get famous. A place where food lovers can look for famous restaurant along with local food vendors.  
+  
+## Target Audience
+* Food enthusiast who wants to try different food.
+* Chef or food vendors who want to serve to masses.
+* Famous restaurant who want to post about themselves.
+
+## Solution Proposal
+FoodFeed will provide a platform for both food lovers along local food vendors and restaurant owner. Food lovers will be able to search and filter on the basis different cuisine and cost. They will be able to give ratings and reviews about their experience. Food vendors and restaurant owners will be able to add details about there services along with their availability. On the basis of their location food lovers will get information about the food joints near to them along with distance from their present location.
+  
+## Data Sources
+[Yelp](https://www.yelp.com/developers)\
+[Zomato](https://developers.zomato.com/api)\
+[GoogleMaps](https://developers.google.com/maps/documentation/maps-static/intro)
+
 
