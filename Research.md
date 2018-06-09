@@ -14,10 +14,10 @@ Accommodare will be a platform which will try to solve all these issue and will 
 
 ## Data Sources
 Want to discuss with faculty regarding api usage. As product can be standalone project without api usage.\
-[Airbnb](https://www.airbnb.com/partner)    
-[Craiglist](https://www.programmableweb.com/api/rentrent)\
-[WayToStay](https://www.programmableweb.com/api/waytostay-channels)\
-[GoogleMaps](https://developers.google.com/maps/documentation/maps-static/intro)
+* [Airbnb](https://www.airbnb.com/partner)    
+* [Craiglist](https://www.programmableweb.com/api/rentrent)\
+* [WayToStay](https://www.programmableweb.com/api/waytostay-channels)\
+* [GoogleMaps](https://developers.google.com/maps/documentation/maps-static/intro)
 
 # 2. MovieBuzz
 
@@ -33,8 +33,8 @@ People loves watching movies and everybody has their own taste. Nowadays multipl
 MovieBuzz will be a platform offering diverse collection of movies from different cultures across the globe. Where user can search and filter on the basis of their interest. Registered user will be offered with additional functionality of reviewing and following friends or people they want to follow. User can filter on the basis of different categories including movie genres, language, duration and type. Application will save user time and makes process of movie selection easy.
   
 ## Data Sources
-[IMDB](http://www.omdbapi.com/)\
-[TMDB](https://www.themoviedb.org/?language=en)
+* [IMDB](http://www.omdbapi.com/)\
+* [TMDB](https://www.themoviedb.org/?language=en)
 
 # 3. FoodFeed
 
@@ -50,8 +50,8 @@ Food lovers are always in search good food. Apart from trying famous restaurant 
 FoodFeed will provide a platform for both food lovers along local food vendors and restaurant owner. Food lovers will be able to search and filter on the basis different cuisine and cost. They will be able to give ratings and reviews about their experience. Food vendors and restaurant owners will be able to add details about there services along with their availability. On the basis of their location food lovers will get information about the food joints near to them along with distance from their present location.
   
 ## Data Sources
-[Yelp](https://www.yelp.com/developers)\
-[Zomato](https://developers.zomato.com/api)\
-[GoogleMaps](https://developers.google.com/maps/documentation/maps-static/intro)
+* [Yelp](https://www.yelp.com/developers)\
+* [Zomato](https://developers.zomato.com/api)\
+* [GoogleMaps](https://developers.google.com/maps/documentation/maps-static/intro)
 
 
