@@ -21,3 +21,6 @@ Accommodare will be a platform which will try to solve all these issue and will 
 ## Sequence Diagram:
 * [Sequence Diagram](https://github.com/ViranchiPaliwal/Web-Development-Project/blob/master/Design/SequentialDiagram.png)
 * [System to External Api Diagram](https://github.com/ViranchiPaliwal/Web-Development-Project/blob/master/Design/ExternalApiDiagram.png)
+
+## Description
+* Class diagram reflects complete architecture. There will be four types of user Admin, Owner, Tenant and Anonymous. Relationship between all the user has been reflected in upper half of sequential diagram. There are three domain objects including Property, Reviews and Address. Interaction between user model and domain object has been reflected in lower half of sequential diagram. To maintain clean interpretation external api interaction has been maintained separately, showing interaction between system and external google api. 
