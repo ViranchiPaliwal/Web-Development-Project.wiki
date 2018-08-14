@@ -1,6 +1,6 @@
 # USER ROLES
 
-## ROLE 1 : OWNER
+## ROLE 1 : OWNER (alice\alice)
 * When user login as owner he will be able to see two buttons on main page along with nav bar setup according to the owner functionality including Home, Profile, MyPosting and MyInvites along with logout at right hand side corner which will be available for all logged in users.
 * One of the button will be Add Property which will take owner to add property page where owner will provide property details at least for all mandatory fields including University list of more than 1900 university accross US.  
 * Here two API getting consumed one is google autocomplete api to fetch location address along with Cloudinary a cloud api which will return token on clicking upload button and selecting a image. This token will be saved for later retrieval of images.
@@ -15,7 +15,7 @@ mode.
 * After owner added multiple properties now its time to discuss Tenant role.   
 
 
-## ROLE 2 : TENANT
+## ROLE 2 : TENANT (bob\bob)
 * When user login as tenant the navbar get updated according to Tenant role including Home, Profile and Wishlist.
 * Two buttons will be available on screen including Search property and wishlist.
 * Lets start with Search Property on clicking it search screen will appear where tenant can input university near which he's looking for apartment. On selecting university list of all apartment posted by owners shows up.
@@ -26,3 +26,13 @@ mode.
 * Apart from property details Tenant have option to send an invitation to owner for the particular apartment. When tenant click click on send invitation status show up with status pending. If tenant click on not interested it take the invitation back.
 * Once owner takes the decision it will be reflect on Tenant screen as Rejected or Approved. If approved tenant can see the link to owner profile to communicate further, which on clicking showcase all information of owner including contact and email address and this flow completes.
 
+## ROLE # : ADMIN (admin\admin)
+* When user login as admin role the homepage will be completely different from other roles.
+* Admin home screen will show all user filtered on the basis of role i.e. Owner and Tenant
+* For owner admin can edit\delete there profile, invites and their properties.
+* For tenant admin can edit\delete there profile and their wishlists.
+* Then all creation functionality is available. Create new user followed creation of wishlist, invites and properties.
+* All user and domain object feasible CRUD operations have been implemented.
+
+## ROLE 4 : ANONYMOUS
+* If user not logged in application will offer him functionality to search properties via Search Property button on home page.  
